@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>⚠️ تنبيه أمني عاجل - اختراق محاكاة ⚠️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: radial-gradient(circle at 20% 30%, #0a0202, #000000);
+            font-family: 'Courier New', 'Segoe UI', 'Cairo', monospace;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* طبقة تأثير تشويش */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: repeating-linear-gradient(0deg, rgba(255, 0, 0, 0.03) 0px, rgba(255, 0, 0, 0.03) 2px, transparent 2px, transparent 8px);
+            pointer-events: none;
+            z-index: 5;
+        }
+
+        /* الحاوية الرئيسية - تصميم متقدم */
+        .cyber-container {
+            max-width: 1100px;
+            width: 100%;
+            background: rgba(8, 4, 8, 0.92);
+            backdrop-filter: blur(10px);
+            border-radius: 32px;
+            border: 1px solid rgba(220, 40, 40, 0.8);
+            box-shadow: 0 0 0 3px #2a0000, 0 0 0 8px #0a0101, 0 20px 40px rgba(0, 0, 0, 0.6);
+            overflow: hidden;
+            position: relative;
+            z-index: 20;
+            transition: all 0.2s;
+        }
+
+        /* رأس جهنمي */
+        .hacked-header {
+            background: #0d0000;
+            padding: 1.8rem 1rem;
+            text-align: center;
+            border-bottom: 3px solid #e33;
+            position: relative;
+        }
+
+        .skull-animation {
+            font-size: 4rem;
+            display: inline-block;
+            animation: glitchSkull 0.7s infinite alternate;
+            filter: drop-shadow(0 0 5px red);
+        }
+
+        @keyframes glitchSkull {
+            0% {
+                transform: translate(0, 0) rotate(0deg);
+                text-shadow: -2px 0 #a00;
+            }
+
+            100% {
+                transform: translate(3px, -2px) rotate(2deg);
+                text-shadow: 3px 0 #f33;
+            }
+        }
+
+        .hacked-header h1 {
+            font-size: 2.2rem;
+            color: #ff3a3a;
+            text-shadow: 0 0 8px #a00, 0 0 15px #f33;
+            letter-spacing: 3px;
+            margin-top: 12px;
+        }
+
+        .header-badge {
+            background: #220000;
+            display: inline-block;
+            padding: 5px 20px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            color: #ff8888;
+            font-family: monospace;
+            margin-top: 10px;
+        }
+
+        /* منطقة المعلومات المسروقة */
+        .data-grid {
+            padding: 1.5rem;
+        }
+
+        .alert-card {
+            background: #120606;
+            border-right: 6px solid #ff3a3a;
+            padding: 1rem 1.3rem;
+            margin-bottom: 1.2rem;
+            border-radius: 20px;
+            transition: 0.1s linear;
+        }
+
+        .alert-card.critical {
+            border-right-color: #ff0000;
+            background: #1f0909;
+            font-weight: bold;
+        }
+
+        .info-line {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            border-bottom: 1px dashed #441111;
+            padding: 8px 0;
+            font-size: 0.95rem;
+        }
+
+        .label {
+            color: #ffaa66;
+            font-weight: bold;
+        }
+
+        .value {
+            color: #ffd8a0;
+            font-family: monospace;
+        }
+
+        .fake-console {
+            background: #03000c;
+            padding: 1rem;
+            border-radius: 18px;
+            font-family: monospace;
+            font-size: 0.8rem;
+            color: #6eff6e;
+            margin: 20px 0;
+            border: 1px solid #2ecc71;
+            white-space: pre-wrap;
+            word-break: break-all;
+            box-shadow: inset 0 0 20px #00000066;
+        }
+
+        .location-box {
+            background: #0b0710;
+            border-radius: 20px;
+            padding: 1rem;
+            margin: 15px 0;
+            border: 1px solid #ff8855;
+        }
+
+        .protection-tips {
+            background: #000000aa;
+            border-radius: 20px;
+            padding: 1rem;
+            margin-top: 20px;
+        }
+
+        .btn-reset {
+            background: #2a0a0a;
+            border: 1px solid #c44;
+            padding: 12px;
+            width: 100%;
+            font-size: 1rem;
+            font-weight: bold;
+            color: #ffb7b7;
+            cursor: pointer;
+            border-radius: 40px;
+            margin-top: 20px;
+            transition: 0.2s;
+        }
+
+        .footer-note {
+            background: #000000aa;
+            text-align: center;
+            padding: 0.8rem;
+            font-size: 0.7rem;
+            color: #aaa;
+            border-top: 1px solid #a22;
+        }
+
+        .glow-red {
+            text-shadow: 0 0 4px red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="cyber-container">
+        <div class="hacked-header">
+            <div class="skull-animation">💀🔥💀</div>
+            <h1>❗ لَقَد تَمَّ اخْتِرَاقُ كُلِّ بَيَانَاتِكَ ❗</h1>
+            <div class="header-badge">[⚠️ هَذِهِ مُحَاكَاةٌ تَوْعَوِيَّةٌ – لَا تَخْوِيفَ حَقِيقِيًّا ⚠️]</div>
+        </div>
+
+        <div class="data-grid">
+            <!-- رسائل التهديد الأساسية -->
+            <div class="alert-card critical">
+                💢 <strong>جَمِيعُ حَسَنَاتِكَ وَبَيَانَاتُكَ قَدْ سُرِقَتْ</strong> 💢<br>
+                تم اختراق البريد الإلكتروني، كلمات المرور، الملفات الشخصية، وسجل التصفح بالكامل (محاكاة توعوية).
+            </div>
+
+            <div class="alert-card">
+                📍 <strong>تَمَّ تَحْدِيدُ مَوْقِعِكَ وَعُنْوَانُ IP</strong> 📍<br>
+                سيتم عرض بيانات تقريبية لأغراض التوعية (بيانات وهمية).
+            </div>
+
+            <!-- معلومات وهمية يتم توليدها من المتصفح (ليست حقيقية ولكنها تظهر مثل بيانات مسربة) -->
+            <div id="dynamicData" class="fake-console">
+                🔄 جارٍ تحميل بيانات الاختراق التجريبية...
+            </div>
+
+            <div id="locationDiv" class="location-box">
+                ⏳ جارٍ تحديد الموقع التقريبي (محاكاة تدريبية) ...
+            </div>
+
+            <div class="alert-card">
+                🔐 <strong>تَمَّ اخْتِرَاقُ جَلَسَةِ الدُّخُولِ</strong> 🔐<br>
+                يستطيع المهاجم الوصول إلى حسابك المصرفي، حسابات التواصل، وبيانات بطاقات الائتمان (سيناريو وهمي).
+            </div>
+
+            <!-- نصائح أمنية حقيقية -->
+            <div class="protection-tips">
+                <h3 style="color:#ffaa55;">🛡️ كيف تحمي نفسك من الاختراق الحقيقي؟</h3>
+                <ul style="margin-right: 20px; margin-top: 10px; color:#dddddd;">
+                    <li>✔️ استخدم كلمات مرور مختلفة ومعقدة لكل حساب.</li>
+                    <li>✔️ فعّل المصادقة الثنائية (2FA) في جميع الخدمات الداعمة.</li>
+                    <li>✔️ لا تضغط على روابط مشبوهة أو تفتح مرفقات غير موثوقة.</li>
+                    <li>✔️ حافظ على تحديث نظام التشغيل والمتصفحات والبرامج.</li>
+                    <li>✔️ استخدم شبكة VPN موثوقة عند الاتصال بشبكات عامة.</li>
+                    <li>✔️ تابع تقارير التسريب HaveIBeenPwned لمعرفة إن كانت بياناتك مسربة سابقًا.</li>
+                </ul>
+            </div>
+
+            <button id="resetSimulationBtn" class="btn-reset">🔄 إعادة ضبط العرض التوضيحي / خروج</button>
+        </div>
+
+        <div class="footer-note">
+            ⚠️ هَذِهِ الصَّفْحَةُ تَعْرِضُ سِينَارْيُو اخْتِرَاقٍ تَدْرِيبِيٍّ – جَمِيعُ البَيَانَاتِ المَعْرُوضَةِ
+            وَهْمِيَّةٌ وَلَا تُمْثِلُ أَيَّ اخْتِرَاقٍ حَقِيقِيٍّ. الغَرَضُ التَّوْعِيَةُ وَتَعْزِيزُ الأَمْنِ
+            السَّيْبَرَانِيِّ.
+        </div>
+    </div>
+
+    <script>
+        // (function () {
+        //     // 1. توليد بيانات وهمية "مسروقة" من الجهاز (ولكنها ليست حساسة حقيقية)
+        //     function generateFakeData() {
+        //         const userAgent = navigator.userAgent;
+        //         const platform = navigator.platform || "unknown";
+        //         const language = navigator.language;
+        //         const screenRes = `${screen.width}x${screen.height}`;
+        //         const timezone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+        //         const fakeSession = "SID_" + Math.random().toString(36).substring(2, 12) + "_DEMO";
+        //         const fakeCookies = document.cookie ? "تم العثور على كوكيز تجريبية" : "لا توجد كوكيز (محاكاة)";
+
+//                 return `
+// ⚡ [SIMULATED_BREACH_DUMP] ⚡
+// ==================================================
+// 🖥️ نظام التشغيل: ${platform}
+// 🌐 المتصفح: ${userAgent.substring(0, 90)}
+// 📱 دقة الشاشة: ${screenRes}
+// 🌍 اللغة: ${language}
+// ⏱️ المنطقة الزمنية: ${timezone}
+// 🍪 ملفات تعريف الارتباط: ${fakeCookies}
+// 🆔 جلسة مخترقة (تجريبية): ${fakeSession}
+// 🔑 كلمات مرور وهمية: (demo_password_hash_fake)
+// 📁 تم الوصول إلى: /home/user/documents/private_fake.txt
+// ==================================================
+// 🛑 هَذِهِ البَيَانَاتِ وَهْمِيَّةٌ، لَمْ تُسْرَقْ أَيُّ بَيَانَاتٍ حَقِيقِيَّةٍ.
+//             `;
+//             }
+
+            // عرض البيانات الديناميكية
+            const dataContainer = document.getElementById('dynamicData');
+            if (dataContainer) {
+                dataContainer.innerText = generateFakeData();
+            }
+
+            // 2. تحديد موقع وهمي (محاكاة) + عرض معلومات IP تقريبية عبر API خارجية (مجانية وآمنة، لا تخزن بيانات)
+            const locationDiv = document.getElementById('locationDiv');
+            if (locationDiv) {
+                locationDiv.innerHTML = "📍 <strong>جاري تحديد الموقع التقريبي (محاكاة تدريبية)</strong> 📍<br>جلب بيانات عامة...";
+                // استخدام خدمة ipinfo.io للحصول على مدينة وبلد تقريبية (بيانات عامة)
+                fetch('https://ipinfo.io/json?token=05c2d63f9f7a4e')
+                    .then(response => response.json())
+                    .then(data => {
+                        const city = data.city || "غير معروف";
+                        const region = data.region || "";
+                        const country = data.country || "";
+                        const ip = data.ip || "محلي";
+                        locationDiv.innerHTML = `
+                        📍 <strong>المَوْقِعُ التَّقْرِيبِيُّ (تَدْرِيبِي)</strong> 📍<br>
+                        🖧 الـ IP: ${ip}<br>
+                        🏙️ المدينة: ${city} ${region}<br>
+                        🌍 البلد: ${country}<br>
+                        ⚠️ هذه معلومات عامة تظهر للمستخدم لأغراض توعوية، وليست اختراقًا حقيقيًا.
+                    `;
+                    })
+                    .catch(() => {
+                        locationDiv.innerHTML = "📍 <strong>محاكاة تحديد الموقع</strong><br>لم نتمكن من جلب بيانات الموقع (محاكاة)، ولكن في السيناريو الحقيقي قد يتمكن المهاجم من معرفة منطقتك تقريبًا.";
+                    });
+            }
+
+            // 3. تأثيرات إضافية - تنبيه وهمي بصري/صوتي (اختياري)
+            // function playBeep() {
+            //     try {
+            //         const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            //         const osc = audioCtx.createOscillator();
+            //         const gain = audioCtx.createGain();
+            //         osc.connect(gain);
+            //         gain.connect(audioCtx.destination);
+            //         osc.frequency.value = 880;
+            //         gain.gain.value = 0.15;
+            //         osc.start();
+            //         gain.gain.exponentialRampToValueAtTime(0.00001, audioCtx.currentTime + 0.8);
+            //         osc.stop(audioCtx.currentTime + 0.8);
+            //     } catch (e) { /* الصوت غير متاح */ }
+            // }
+            // تشغيل نغمة تحذير خفيفة لأول مرة (اختياري)
+            setTimeout(() => { playBeep(); }, 500);
+
+            // 4. إعادة ضبط المحاكاة (زر الإغلاق)
+            const resetBtn = document.getElementById('resetSimulationBtn');
+            if (resetBtn) {
+                resetBtn.addEventListener('click', () => {
+                    alert("🛡️ تم إلغاء وضع المحاكاة. تذكر: لا يوجد اختراق حقيقي، هذه الصفحة لأغراض التوعية فقط.");
+                    window.location.reload();
+                });
+            }
+
+            // منع النسخ أو النقر الأيمن بشكل توعوي (زيادة الإحساس بالاختراق)
+            document.addEventListener('contextmenu', (e) => {
+                e.preventDefault();
+                alert("⚠️ في سيناريو الاختراق الحقيقي، قد يعطل المخترق بعض الوظائف. هذه محاكاة توعوية.");
+            });
+
+            // رسالة كونسول واضحة جدًا للمطورين أو المتدربين
+            console.log("%c🔴 هذه الصفحة هي محاكاة توعوية فقط، لا تخف، بياناتك آمنة تمامًا 🔴", "color: #ff7777; background: black; font-size: 14px; padding: 6px; border-radius: 8px;");
+        })();
+    </script>
+</body>
+
+</html>
